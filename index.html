@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Chat Summarizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📊 WhatsApp Chat Summarizer <span>(Prototype)</span></h1>
+
+    <div class="upload-box" id="drop-zone">
+      <p>Drag and drop file here</p>
+      <input type="file" id="fileInput" accept=".txt">
+      <small>Limit 200 MB per file · TXT</small>
+    </div>
+
+    <div id="fileInfo" class="file-info"></div>
+
+    <div class="date-section">
+      <label>Start date</label>
+      <input type="date" id="startDate">
+      <label>End date</label>
+      <input type="date" id="endDate">
+    </div>
+
+    <button onclick="summarizeChat()" class="summary-btn">🔍 Generate Summary</button>
+
+    <div id="statusMessage" class="status-message"></div>
+    <div id="output" class="output-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

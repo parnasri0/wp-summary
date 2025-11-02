@@ -1,0 +1,128 @@
+/* ==== GLOBAL STYLES ==== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f1117;
+  color: #e6e6e6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px;
+}
+
+/* ==== CONTAINER ==== */
+.container {
+  background: #1e1f26;
+  padding: 30px;
+  border-radius: 15px;
+  width: 600px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+/* ==== HEADINGS ==== */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #9ddefe;
+}
+
+h3 {
+  color: #ff79c6;
+}
+
+/* ==== BUTTON ==== */
+button {
+  background: #008cff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #0074d9;
+}
+
+/* ==== UPLOAD BOX ==== */
+.upload-box {
+  background: #1f1f1f;
+  border: 2px dashed #444;
+  border-radius: 12px;
+  padding: 40px;
+  margin-top: 20px;
+  transition: border-color 0.3s ease;
+}
+
+.upload-box:hover {
+  border-color: #00ff99;
+}
+
+/* ==== FILE INPUT ==== */
+input[type="file"] {
+  margin-top: 10px;
+}
+
+/* ==== FILE INFO & STATUS ==== */
+.file-info, .status-message {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.file-info {
+  background: #222;
+}
+
+.status-message.success {
+  background: #004d00;
+  color: #b3ffb3;
+}
+
+.status-message.info {
+  background: #003366;
+  color: #cce5ff;
+}
+
+/* ==== OUTPUT BOX ==== */
+#output {
+  margin-top: 25px;
+  background: #11141b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* ==== TEXT STYLES ==== */
+strong {
+  color: #50fa7b;
+}
+
+ul {
+  list-style-type: disc;
+  margin-left: 25px;
+}
+
+p, li {
+  line-height: 1.6;
+}
+
+/* ==== DATE INPUT ==== */
+input[type="date"] {
+  background: #222;
+  color: #f5f5f5;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 8px;
+  margin: 10px 5px;
+}
+
+input[type="date"]:focus {
+  outline: none;
+  border-color: #00ff99;
+}
